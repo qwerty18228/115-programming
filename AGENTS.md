@@ -7,3 +7,6 @@
   - 執行：`& "C:\Users\user\anaconda3\Scripts\conda.exe" run -n iem_python python <script.py>`
   - 安裝：`& "C:\Users\user\anaconda3\Scripts\conda.exe" install -n iem_python <pkg>`
 - Repo 現況為綠地（僅 `.git/` + 本檔，無 manifests、無 CI）；選定建置 / 測試 / lint 流程後需回來補上確切指令。
+- Streamlit 應用程式啟動：`& "C:\Users\user\anaconda3\Scripts\conda.exe" run -n iem_python streamlit run "mediapipe example\body_detect.py"`
+- Python 語法檢查：`& "C:\Users\user\anaconda3\Scripts\conda.exe" run -n iem_python python -m py_compile "mediapipe example\body_detect.py"`
+- 目前尚未設定自動化測試或 lint 工具；本次以 `py_compile` 作為程式語法檢查。
